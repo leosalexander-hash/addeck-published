@@ -1,27 +1,27 @@
 {
-  "version": "0.2.11",
-  "createdAt": "2026-12-16T23:13:18.406Z",
-  "commit": "6ebec71ae04d2601ecaa9bc691965d3d4c7439c8",
+  "version": "0.2.12",
+  "createdAt": "2026-12-17T06:40:43.352Z",
+  "commit": "f0d0ff6d08234b9de077128f28f50507d8f99006",
   "node": "24.21.0",
-  "zip": "addeck-0.2.11-win32-x64.zip",
-  "size": 181953671,
-  "sha256": "e4c710c22ac33879ea385a9cc1df0fa43b6a12b2ad6bb470a5e764cca6532a4c",
-  "url": "https://github.com/leosalexander-hash/addeck-published/releases/tag/v0.2.11",
+  "zip": "addeck-0.2.12-win32-x64.zip",
+  "size": 181955872,
+  "sha256": "746303cf68a72717f739679679a298f10a6f7374d7593284d2bbd344fbfec638",
+  "url": "https://github.com/leosalexander-hash/addeck-published/releases/tag/v0.2.12",
   "packages": {
     "win32-x64": {
-      "zip": "addeck-0.2.11-win32-x64.zip",
-      "size": 181953671,
-      "sha256": "e4c710c22ac33879ea385a9cc1df0fa43b6a12b2ad6bb470a5e764cca6532a4c"
+      "zip": "addeck-0.2.12-win32-x64.zip",
+      "size": 181955872,
+      "sha256": "746303cf68a72717f739679679a298f10a6f7374d7593284d2bbd344fbfec638"
     },
     "darwin-arm64": {
-      "zip": "addeck-0.2.11-darwin-arm64.zip",
-      "size": 178805586,
-      "sha256": "46a0b1e8d5bc77431cd19ca2ef9f434062c195fc75d148f3077243b3a4a01106"
+      "zip": "addeck-0.2.12-darwin-arm64.zip",
+      "size": 178808088,
+      "sha256": "1345c451d410f05c2f600ffef7f75e26e2d272d3cf04c230fdc5e769730d65f2"
     },
     "linux-x64": {
-      "zip": "addeck-0.2.11-linux-x64.zip",
-      "size": 194449677,
-      "sha256": "b68b1bf838c373892af94e496c9e29c5a908fd2329f99bf933099c1da9e73aa3"
+      "zip": "addeck-0.2.12-linux-x64.zip",
+      "size": 194452047,
+      "sha256": "9948c8f16bb994fb03a131bfb7efcbde18380cf779da04c9c7bcea79817d2cd8"
     }
   }
 }
